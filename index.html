@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Singh Hardware Pvt Ltd - Quality Hardware & Building Materials</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-wrapper">
+                <div class="logo">
+                    <img src="assets/logo.jpeg" alt="Singh Hardware Logo" class="logo-img">
+                    <span class="logo-text">Singh Hardware</span>
+                </div>
+                <ul class="nav-menu">
+                    <li><a href="#home" class="nav-link">Home</a></li>
+                    <li><a href="#about" class="nav-link">About</a></li>
+                    <li><a href="#products" class="nav-link">Products</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+                <div class="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>Welcome to Singh Hardware Pvt Ltd</h1>
+            <p>Your trusted supplier of quality hardware, electrical, and plumbing materials</p>
+            <button class="cta-button" onclick="scrollToProducts()">Explore Products</button>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="section-header">
+                <h2>About Us</h2>
+                <div class="header-line"></div>
+            </div>
+            <div class="about-content">
+                <div class="about-text">
+                    <h3>Your Trusted Hardware Partner</h3>
+                    <p>Singh Hardware Pvt Ltd is a leading supplier of premium quality hardware, electrical, and
+                        plumbing materials. With years of experience in the industry, we pride ourselves on offering the
+                        best products at wholesale rates.</p>
+                    <p>Our commitment to quality and customer satisfaction has made us a preferred choice for
+                        contractors, builders, and retailers across the region.</p>
+                    <div class="features">
+                        <div class="feature-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Quality Products</span>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Wholesale Rates</span>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Expert Guidance</span>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Fast Delivery</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image">
+                    <img src="https://images.unsplash.com/photo-1504148455328-c376907d081c?w=500&h=400&fit=crop"
+                        alt="Hardware Store">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section id="products" class="products">
+        <div class="container">
+            <div class="section-header">
+                <h2>Our Products</h2>
+                <div class="header-line"></div>
+            </div>
+
+            <div class="filter-buttons">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="construction">Construction</button>
+                <button class="filter-btn" data-filter="pipes">Pipes & Fittings</button>
+                <button class="filter-btn" data-filter="roofing">Roofing</button>
+                <button class="filter-btn" data-filter="fasteners">Fasteners</button>
+                <button class="filter-btn" data-filter="hardware">Hardware</button>
+                <button class="filter-btn" data-filter="paint">Paint & Finishing</button>
+            </div>
+
+            <div class="products-grid">
+                <!-- Construction Materials -->
+                <div class="product-card" data-category="construction">
+                    <img src="https://images.unsplash.com/photo-1588783948922-c0732aa0e821?w=300&h=250&fit=crop"
+                        alt="Cement">
+                    <h3>Cement</h3>
+                    <p>Premium quality Portland cement for all construction needs</p>
+                </div>
+                <div class="product-card" data-category="construction">
+                    <img src="https://images.unsplash.com/photo-1621905251918-48416bd8575a?w=300&h=250&fit=crop"
+                        alt="Sand & Aggregate">
+                    <h3>Sand & Aggregate</h3>
+                    <p>High-quality sand and aggregate materials</p>
+                </div>
+                <div class="product-card" data-category="construction">
+                    <img src="https://images.unsplash.com/photo-1615971677499-5467cbab01c0?w=300&h=250&fit=crop"
+                        alt="Bricks">
+                    <h3>Bricks & Fly Ash Bricks</h3>
+                    <p>Durable bricks and eco-friendly fly ash bricks</p>
+                </div>
+                <div class="product-card" data-category="construction">
+                    <img src="https://images.unsplash.com/photo-1587293852726-70cdb56c2866?w=300&h=250&fit=crop"
+                        alt="TMT Bars">
+                    <h3>TMT Bars & Steel Rods</h3>
+                    <p>High-strength steel bars and rods</p>
+                </div>
+                <div class="product-card" data-category="construction">
+                    <img src="https://images.unsplash.com/photo-1565345079098-9c953ea385a4?w=300&h=250&fit=crop"
+                        alt="Binding Wire">
+                    <h3>Binding Wire</h3>
+                    <p>Quality binding wire for construction</p>
+                </div>
+
+                <!-- Pipes & Fittings -->
+                <div class="product-card" data-category="pipes">
+                    <img src="https://images.unsplash.com/photo-1607400201889-565b1ee75f8e?w=300&h=250&fit=crop"
+                        alt="GI Pipes">
+                    <h3>GI & MS Pipes</h3>
+                    <p>Galvanized and mild steel pipes for various applications</p>
+                </div>
+                <div class="product-card" data-category="pipes">
+                    <img src="https://images.unsplash.com/photo-1617791160505-6f00504e3519?w=300&h=250&fit=crop"
+                        alt="PVC Pipes">
+                    <h3>PVC Pipes & Fittings</h3>
+                    <p>Durable PVC pipes and fittings for water systems</p>
+                </div>
+                <div class="product-card" data-category="pipes">
+                    <img src="https://images.unsplash.com/photo-1621905252507-b35492cc74b4?w=300&h=250&fit=crop"
+                        alt="CPVC Pipes">
+                    <h3>UPVC/CPVC Pipes</h3>
+                    <p>Premium plastic pipes for hot and cold water</p>
+                </div>
+                <div class="product-card" data-category="pipes">
+                    <img src="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?w=300&h=250&fit=crop"
+                        alt="Manhole Covers">
+                    <h3>Manhole Covers</h3>
+                    <p>Sturdy manhole covers for drainage systems</p>
+                </div>
+
+                <!-- Roofing -->
+                <div class="product-card" data-category="roofing">
+                    <img src="https://images.unsplash.com/photo-1632778142991-14382df4c527?w=300&h=250&fit=crop"
+                        alt="Roofing Sheets">
+                    <h3>Roofing Sheets</h3>
+                    <p>GI, colour-coated, and polycarbonate roofing sheets</p>
+                </div>
+
+                <!-- Fasteners -->
+                <div class="product-card" data-category="fasteners">
+                    <img src="https://images.unsplash.com/photo-1611348524140-53c9a25263d6?w=300&h=250&fit=crop"
+                        alt="Nails">
+                    <h3>Nails</h3>
+                    <p>Wire, concrete, and roofing nails in various sizes</p>
+                </div>
+                <div class="product-card" data-category="fasteners">
+                    <img src="https://images.unsplash.com/photo-1599810607112-c359aea4fb35?w=300&h=250&fit=crop"
+                        alt="Screws">
+                    <h3>Screws</h3>
+                    <p>Wood, self-tapping, and drywall screws</p>
+                </div>
+                <div class="product-card" data-category="fasteners">
+                    <img src="https://images.unsplash.com/photo-1565345079098-9c953ea385a4?w=300&h=250&fit=crop"
+                        alt="Nuts & Bolts">
+                    <h3>Nuts, Bolts & Washers</h3>
+                    <p>MS, SS, and GI nuts, bolts, and washers</p>
+                </div>
+                <div class="product-card" data-category="fasteners">
+                    <img src="https://images.unsplash.com/photo-1504148455328-c376907d081c?w=300&h=250&fit=crop"
+                        alt="Anchors">
+                    <h3>Anchors & Rawl Bolts</h3>
+                    <p>Heavy-duty anchors and rawl bolts</p>
+                </div>
+                <div class="product-card" data-category="fasteners">
+                    <img src="https://images.unsplash.com/photo-1530124566582-a618bc2615dc?w=300&h=250&fit=crop"
+                        alt="Rivets">
+                    <h3>Rivets & Threaded Rods</h3>
+                    <p>Industrial rivets and threaded rods</p>
+                </div>
+
+                <!-- Hardware Fittings -->
+                <div class="product-card" data-category="hardware">
+                    <img src="https://images.unsplash.com/photo-1581092918056-0c4c3acd378a?w=300&h=250&fit=crop"
+                        alt="Hinges">
+                    <h3>Hinges</h3>
+                    <p>Durable hinges for doors and windows</p>
+                </div>
+                <div class="product-card" data-category="hardware">
+                    <img src="https://images.unsplash.com/photo-1581092160562-40038f0c0c2b?w=300&h=250&fit=crop"
+                        alt="Tower Bolts">
+                    <h3>Tower Bolts</h3>
+                    <p>Heavy-duty tower bolts for secure locking</p>
+                </div>
+                <div class="product-card" data-category="hardware">
+                    <img src="https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?w=300&h=250&fit=crop"
+                        alt="Door Fittings">
+                    <h3>Door Handles & Locks</h3>
+                    <p>Mortise locks, rim locks, and padlocks</p>
+                </div>
+                <div class="product-card" data-category="hardware">
+                    <img src="https://images.unsplash.com/photo-1581092918041-fdfea0acb9de?w=300&h=250&fit=crop"
+                        alt="Door Closers">
+                    <h3>Door Closers & Stops</h3>
+                    <p>Automatic door closers and door stoppers</p>
+                </div>
+                <div class="product-card" data-category="hardware">
+                    <img src="https://images.unsplash.com/photo-1581092162392-8c6d2fd58fb3?w=300&h=250&fit=crop"
+                        alt="Window Hardware">
+                    <h3>Window Stays & Drawer Channels</h3>
+                    <p>Smooth window stays and drawer hardware</p>
+                </div>
+
+                <!-- Paint & Finishing -->
+                <div class="product-card" data-category="paint">
+                    <img src="https://images.unsplash.com/photo-1589939705384-5185137a7f0f?w=300&h=250&fit=crop"
+                        alt="Paints">
+                    <h3>Paints & Primers</h3>
+                    <p>Enamel, emulsion, and primer paints</p>
+                </div>
+                <div class="product-card" data-category="paint">
+                    <img src="https://images.unsplash.com/photo-1604709177225-055f99402ea3?w=300&h=250&fit=crop"
+                        alt="Wall Putty">
+                    <h3>Wall Putty</h3>
+                    <p>Premium wall putty for smooth finishing</p>
+                </div>
+                <div class="product-card" data-category="paint">
+                    <img src="https://images.unsplash.com/photo-1572981779307-38b8cabb2407?w=300&h=250&fit=crop"
+                        alt="Polish & Varnish">
+                    <h3>Polish, Varnish & Thinner</h3>
+                    <p>Wood polish, varnish, and paint thinner</p>
+                </div>
+                <div class="product-card" data-category="paint">
+                    <img src="https://images.unsplash.com/photo-1581092162392-8c6d2fd58fb4?w=300&h=250&fit=crop"
+                        alt="Brushes">
+                    <h3>Brushes & Rollers</h3>
+                    <p>Professional brushes and rollers</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="section-header">
+                <h2>Contact Us</h2>
+                <div class="header-line"></div>
+            </div>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="info-item">
+                        <div class="info-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <div class="info-text">
+                            <h3>Shop Address</h3>
+                            <p>Singh Hardware Pvt Ltd<br>
+                                123 Industrial Area<br>
+                                Near Main Market<br>
+                                City, State - 123456</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <div class="info-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div class="info-text">
+                            <h3>Email</h3>
+                            <p><a href="mailto:info@singhhardware.com">info@singhhardware.com</a></p>
+                            <p><a href="mailto:sales@singhhardware.com">sales@singhhardware.com</a></p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <div class="info-icon">
+                            <i class="fas fa-phone"></i>
+                        </div>
+                        <div class="info-text">
+                            <h3>Phone</h3>
+                            <p><a href="tel:+91-9876543210">+91-9876543210</a></p>
+                            <p><a href="tel:+91-9123456789">+91-9123456789</a></p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <div class="info-icon">
+                            <i class="fas fa-clock"></i>
+                        </div>
+                        <div class="info-text">
+                            <h3>Business Hours</h3>
+                            <p>Monday - Saturday: 9:00 AM - 6:00 PM<br>
+                                Sunday: 10:00 AM - 2:00 PM</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-form">
+                    <h3>Send us a Message</h3>
+                    <form id="contactForm">
+                        <input type="text" placeholder="Your Name" required>
+                        <input type="email" placeholder="Your Email" required>
+                        <input type="text" placeholder="Subject" required>
+                        <textarea placeholder="Your Message" rows="5" required></textarea>
+                        <button type="submit" class="submit-btn">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 Singh Hardware Pvt Ltd. All rights reserved.</p>
+            <div class="social-links">
+                <a href="#"><i class="fab fa-facebook"></i></a>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-linkedin"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
